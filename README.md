@@ -33,23 +33,23 @@ All wallpapers are 3840x2160. The stills are from HBO's *Lanterns*; the series, 
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-ring-face.jpg" alt="Hal's ring face, drawn"><br><sub>01 Ring Face</sub></td>
-    <td><img src="backgrounds/02-sinestro-ring-face.jpg" alt="The ring face in fear yellow, drawn"><br><sub>02 Sinestro Ring Face</sub></td>
-    <td><img src="backgrounds/03-title-omarchy.jpg" alt="Title card with the Omarchy wordmark"><br><sub>03 Title Omarchy</sub></td>
+    <td><img src="backgrounds/01-ring-face.webp" alt="Hal's ring face, drawn"><br><sub>01 Ring Face</sub></td>
+    <td><img src="backgrounds/02-sinestro-ring-face.webp" alt="The ring face in fear yellow, drawn"><br><sub>02 Sinestro Ring Face</sub></td>
+    <td><img src="backgrounds/03-title-omarchy.webp" alt="Title card with the Omarchy wordmark"><br><sub>03 Title Omarchy</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-hal-ring.jpg" alt="Hal's ring on a wet floor"><br><sub>04 Hal Ring</sub></td>
-    <td><img src="backgrounds/05-john-lantern.jpg" alt="John's lantern held in both hands"><br><sub>05 John Lantern</sub></td>
-    <td><img src="backgrounds/06-john-lantern-contours.jpg" alt="Lantern drawn as contour lines"><br><sub>06 John Lantern Contours</sub></td>
+    <td><img src="backgrounds/04-hal-ring.webp" alt="Hal's ring on a wet floor"><br><sub>04 Hal Ring</sub></td>
+    <td><img src="backgrounds/05-john-lantern.webp" alt="John's lantern held in both hands"><br><sub>05 John Lantern</sub></td>
+    <td><img src="backgrounds/06-john-lantern-contours.webp" alt="Lantern drawn as contour lines"><br><sub>06 John Lantern Contours</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/07-tunnel.jpg" alt="Two figures in a lit tunnel"><br><sub>07 Tunnel</sub></td>
-    <td><img src="backgrounds/08-motel-night.jpg" alt="Motel at night under a green sky"><br><sub>08 Motel Night</sub></td>
-    <td><img src="backgrounds/09-beacon.jpg" alt="The lantern beacon glowing"><br><sub>09 Beacon</sub></td>
+    <td><img src="backgrounds/07-tunnel.webp" alt="Two figures in a lit tunnel"><br><sub>07 Tunnel</sub></td>
+    <td><img src="backgrounds/08-motel-night.webp" alt="Motel at night under a green sky"><br><sub>08 Motel Night</sub></td>
+    <td><img src="backgrounds/09-beacon.webp" alt="The lantern beacon glowing"><br><sub>09 Beacon</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/10-hal-john-bleachers.jpg" alt="Hal and John at the bleachers at night"><br><sub>10 Hal John Bleachers</sub></td>
-    <td><img src="backgrounds/11-hal-john-park.jpg" alt="Hal and John in the park at night"><br><sub>11 Hal John Park</sub></td>
-    <td><img src="backgrounds/12-mogo.jpg" alt="Mogo, the living planet, wearing the Lantern emblem"><br><sub>12 Mogo</sub></td>
+    <td><img src="backgrounds/10-hal-john-bleachers.webp" alt="Hal and John at the bleachers at night"><br><sub>10 Hal John Bleachers</sub></td>
+    <td><img src="backgrounds/11-hal-john-park.webp" alt="Hal and John in the park at night"><br><sub>11 Hal John Park</sub></td>
+    <td><img src="backgrounds/12-mogo.webp" alt="Mogo, the living planet, wearing the Lantern emblem"><br><sub>12 Mogo</sub></td>
   </tr>
 </table>
