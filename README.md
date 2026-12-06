@@ -53,3 +53,7 @@ All wallpapers are 3840x2160. The stills are from HBO's *Lanterns*; the series, 
     <td><img src="backgrounds/12-mogo.webp" alt="Mogo, the living planet, wearing the Lantern emblem"><br><sub>12 Mogo</sub></td>
   </tr>
 </table>
+
+## License
+
+MIT License for the theme files; the stills from HBO's Lanterns and the Green Lantern characters and emblem are not covered (see [LICENSE](LICENSE)).
