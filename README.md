@@ -6,8 +6,6 @@ An Omarchy theme based on HBO's *Lanterns*, built from the objects at the centre
 
 ![Lanterns Omarchy theme preview](preview.png)
 
-![Lanterns unlock screen with Hal's ring face](preview-unlock.png)
-
 ## Install
 
 ```bash
@@ -17,8 +15,8 @@ omarchy theme install https://github.com/Devis99/omarchy-lanterns-theme
 ## What's Included
 
 - Core Omarchy colours, a Glint window border (emerald into brass) and a ring-styled bar, menu and launcher.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-olive icons.
-- A ring-face Plymouth unlock logo and a 12-wallpaper set in `backgrounds/`, with an animated intro for the ring face.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
+- A 12-wallpaper set in `backgrounds/`, with an animated intro for the ring face.
 - The palette as a Base24 scheme in `lanterns-base24.yaml`.
 
 ## Palette
@@ -29,7 +27,7 @@ It is a dark theme without being another jade theme: the ground is near-neutral 
 
 ## Wallpapers
 
-All wallpapers are 3840x2160. The stills are from HBO's *Lanterns*; the series, its characters and the Green Lantern emblem belong to DC and Warner Bros. Discovery. They're here for personal desktop theming in an unofficial fan theme. Episode and timestamp for each are in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160. The stills are from HBO's *Lanterns*; the series, its characters and the Green Lantern emblem belong to DC and Warner Bros. Discovery. They're here for personal desktop theming in an unofficial fan theme. Episode and timestamp for each are in `SOURCES.md`.
 
 <table>
   <tr>

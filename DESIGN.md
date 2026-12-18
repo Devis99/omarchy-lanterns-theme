@@ -15,8 +15,7 @@
 | Unfocused window | The ring in shadow | Dim brass at 60% opacity. |
 | Bar | The ring's frame | Same graphite as the windows, brass lettering, so bar and window are one object. |
 | Menu / launcher selection | The ring itself | 2px brass gradient frame, faint emerald enamel inside, text in the lit emerald of the stone. |
-| Accent and icons | John's lantern glass | Olive green; Yaru-olive icons match it. |
-| Unlock screen | The ring face | Flat vector of the ring on graphite. |
+| Accent | John's lantern glass | Olive green. |
 
 ## Palette and provenance
 
