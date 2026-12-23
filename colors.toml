@@ -35,3 +35,21 @@ bright_magenta       = "#a1ce7b"  # glass_hi
 # Glint: light catching the ring, emerald stone into brass frame; dark at both ends.
 hyprland_active_border = "rgb(141412) rgb(009863) rgb(a6936b) rgb(141412) 135deg"
 hyprland_inactive_border = "rgba(5f583e99)"  # brass_dim
+
+# ANSI terminal colors
+color0 = "#141412"
+color1 = "#ee9b57"
+color2 = "#009863"
+color3 = "#d9cf63"
+color4 = "#7db6bd"
+color5 = "#83b755"
+color6 = "#89d0aa"
+color7 = "#d1cab5"
+color8 = "#89867c"
+color9 = "#fcba89"
+color10 = "#24ba7d"
+color11 = "#ece596"
+color12 = "#a9d4d8"
+color13 = "#a1ce7b"
+color14 = "#ade3c5"
+color15 = "#f0ebdc"
