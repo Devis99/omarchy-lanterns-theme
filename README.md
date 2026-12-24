@@ -1,5 +1,7 @@
 # Lanterns Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/lanterns)
+
 An Omarchy theme based on HBO's *Lanterns*, built from the objects at the centre of the show rather than its green-glow reputation: Hal Jordan's ring, John Stewart's lantern, a motel sign at night. A graphite ground carries bone text, the ring's emerald and brass frame every focused window, and the bar and menus are cut from the same metal.
 
 ## Preview
